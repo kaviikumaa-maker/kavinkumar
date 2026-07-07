@@ -118,7 +118,7 @@ Rental Management System
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kaviikumaa-maker&theme=tokyonight"/>
 
 </p>
 
@@ -128,7 +128,7 @@ Rental Management System
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kaviikumaa-maker&theme=tokyo-night"/>
 
 </p>
 
