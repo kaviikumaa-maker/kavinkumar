@@ -58,7 +58,7 @@
 ## 📊 PlaceIQ – Intelligent Placement Analytics Platform
 
 - GitHub & LinkedIn Integration
-- Student Profile Analysis
+- Student Profile Analysis 
 - Personalized Learning Recommendations
 
 ---
